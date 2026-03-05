@@ -55,7 +55,7 @@ export function Sidebar() {
                     >
                         <div className="flex items-center gap-3">
                             <Library className={`h-5 w-5 transition-colors ${location.pathname.includes('library') ? 'text-secondary' : 'text-muted-foreground'} group-hover:text-secondary`}/>
-                            <span className={`font-medium ${location.pathname.includes('library') ? 'text-slate-950' : 'text-slate-900'}`}>Biblioteca</span>
+                            <span className={`font-medium ${location.pathname.includes('library') ? 'text-secondary' : 'text-white'}`}>Biblioteca</span>
                         </div>
                         <ChevronDown className={`h-4 w-4 transition-transform duration-300 ${isLibraryOpen ? '' : '-rotate-90'}`} />
                     </Button>
